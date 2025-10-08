@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .container{
+        background-color:beige;
+        height:1600px;
+        width:1000px;
+        margin:auto;
+        border:2px solid black;
+        padding:5px;
+       /* https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUd4oSev3-H-OEKifmV2wqiDg0L39Sscq5UA&s*/
+        /*grid-template-columns:1fr 1fr 1fr;*/
+        display:grid;
+        grid-template-columns:1fr 1fr 1fr;
+        grid-template-rows:1fr 1fr 1fr;
+        grid-gap: 2px;
+        
+    }
+    .box{
+        background-color:cornsilk;
+        width:200px;
+        height:200px;
+        margin:2px;
+        padding:2px;
+        border:2px solid black;
+        border-radius:20px ;
+    }
+@media(max-width:500px){
+    .container{
+        /* display:grid; */
+        grid-template-columns:1fr 1fr ;
+        /* grid-template-rows:1fr 1fr;*/
+    }
+
+}
+@media(max-width:700px){
+    .container{
+        /* display:grid; */
+        grid-template-columns:1fr, 1fr , 1fr ;
+        /* grid-template-rows:1fr; */
+
+    }
+}
+
+     
+
+
+    
+
+
+
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="box 1">
+            <img src="https://hips.hearstapps.com/hmg-prod/images/dog-puppy-on-garden-royalty-free-image-1586966191.jpg?crop=0.752xw:1.00xh;0.175xw,0&resize=1200:*" width="200px">
+        </div>
+        <div class="box2">
+            <img src="https://cdn.shopify.com/s/files/1/0086/0795/7054/files/Golden-Retriever.jpg?v=1645179525"width="200px" height="200px" height="200px">
+        </div>
+        <div class="box3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdgwlLnfdM75IVP2P4kGFgQmJcQMkJEE77RA&s" width="200px"height="200px">
+        </div>
+        <div class="box4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Nf8hNeUSKYYCb8O5G8zTrBs9oX7wMD9YUA&s" width="200px" height="200px">
+        </div>
+        <div class="box5">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqxfTVVwh1IkVw1bgnsZx4ftUAYtiDD4TicQ&s" width="200px" height="200px">
+        </div>
+        <div class="box6">
+            <img src="https://rukminim2.flixcart.com/image/480/640/l071d3k0/poster/q/u/k/medium-cute-dogs-cute-puppies-pomeranian-fulffy-dog-golden-original-imagcf8wgyxqkeuf.jpeg?q=90" width="200px" height="200px">
+        </div>
+        <div class="box7">
+            <img src="https://images.wagwalkingweb.com/media/daily_wag/blog_articles/hero/1723114015.705158/popular-dogs-hero-1.jpg"width="200px" height="200px">
+        </div>
+        <div class="box8">
+            <img src="https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/6ace/live/4190bd20-a276-11ef-aa19-39e0adebaf4e.jpg" width="200px" height="200px">
+            </div>
+        <div class="box9">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUd4oSev3-H-OEKifmV2wqiDg0L39Sscq5UA&s" width="200px" height="200px">
+            </div>
+    </div>
+</body>
+</html>
